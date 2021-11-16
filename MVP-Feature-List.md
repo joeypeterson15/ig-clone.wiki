@@ -1,7 +1,7 @@
 [Home ](https://github.com/yosefalan/dont_forget_the_baby/wiki)
 # MVP Feature List
 
-Instagram clone is a clone of instagram. Ig clone is a web based application for helping users manage their time and organize daily tasks.
+Instagram clone is a clone of instagram. Ig clone is a web based application that enables users to share pictures and comments.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
